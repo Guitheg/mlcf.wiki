@@ -1,1 +1,1 @@
-Welcome to the CG-RBI wiki!
+Welcome to the CTBT wiki!
