@@ -1,4 +1,4 @@
-# Available Indice and the associate columns/features name its add:
+# Available Indice and the associate columns/features name
 * ADX
   * **adx** (Average Directional Movement Index) - bounds (0, 100)
 * P_DIM
