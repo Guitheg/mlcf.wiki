@@ -91,7 +91,45 @@
   * **ich_lead_spanA**
   * **ich_lead_spanB**
 * PATTERNS
-  * ****
-  * ****
-  * ****
-  * ****
+  * **CDLHAMMER**
+  * **CDLINVERTEDHAMMER**
+  * **CDLDRAGONFLYDOJI**
+  * **CDLPIERCING**
+  * **CDLMORNINGSTAR**
+  * **CDL3WHITESOLDIERS**
+  * **CDLHANGINGMAN**
+  * **CDLSHOOTINGSTAR**
+  * **CDLGRAVESTONEDOJI**
+  * **CDLDARKCLOUDCOVER**
+  * **CDLEVENINGDOJISTAR**
+  * **CDLEVENINGSTAR**
+  * **CDL3LINESTRIKE**
+  * **CDLSPINNINGTOP**
+  * **CDLENGULFING**
+  * **CDLHARAMI**
+  * **CDL3OUTSIDE**
+  * **CDL3INSIDE**
+* CANDLE_DIR
+  * **candle_dir**
+* CANDLE_HEIGHT
+  * **candle_height**
+* PERCENTGROWTH
+  * **dopen1**
+  * **dopen3**
+  * **dopen5**
+  * **dclose1**
+  * **dclose3**
+  * **dclose5**
+  * **dlow1**
+  * **dlow3**
+  * **dlow5**
+  * **dhigh1**
+  * **dhigh3**
+  * **dhigh5**
+* SMA1
+  * **SMA1**
+* LNSMA1
+  * **lnSMA1**
+* RETURN
+  * **return**
+* STATS
