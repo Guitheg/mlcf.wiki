@@ -133,3 +133,65 @@
 * RETURN
   * **return**
 * STATS
+  * **kurtosis5**
+  * **kurtosis10**
+  * **kurtosis21**
+  * **kurtosis50**
+  * **kurtosis100**
+  * **skewness3**
+  * **skewness5**
+  * **skewness10**
+  * **skewness21**
+  * **skewness50**
+  * **skewness100**
+  * **median3**
+  * **median5**
+  * **median10**
+  * **median21**
+  * **median50**
+  * **median100**
+  * **minimum3**
+  * **minimum5**
+  * **minimum10**
+  * **minimum21**
+  * **minimum50**
+  * **minimum100**
+  * **maximum3**
+  * **maximum5**
+  * **maximum10**
+  * **maximum21**
+  * **maximum50**
+  * **maximum100**
+  * **std3**
+  * **std5**
+  * **std10**
+  * **std21**
+  * **std50**
+  * **std100**
+  * **variance3**
+  * **variance5**
+  * **variance10**
+  * **variance21**
+  * **variance50**
+  * **variance100**
+  * **quantile025_3**
+  * **quantile025_5**
+  * **quantile025_10**
+  * **quantile025_21**
+  * **quantile025_50**
+  * **quantile025_100**
+  * **quantile075_3**
+  * **quantile075_5**
+  * **quantile075_10**
+  * **quantile075_21**
+  * **quantile075_50**
+  * **quantile075_100**
+  * **mean3**
+  * **mean5**
+  * **mean10**
+  * **mean21**
+  * **mean50**
+  * **mean100**
+
+
+
