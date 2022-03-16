@@ -4,6 +4,7 @@
 * P_DIM
   * **plus_dm** (+ Directional Movement) - no bounds
   * **plus_di** (+ Directional Indicator) - bounds (0, 100)
+  * **dplus_dm** (Derivative of + Derectional Movement) - no bounds
 * M_DIM
   * **minus_dm** (- Directional Movement) - no bounds
   * **minus_di** (- Directional Indicator) - bounds (0, 100)
