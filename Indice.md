@@ -66,6 +66,7 @@
   * **ema100**
 * SMA
   * **sma3**
+  * **dsma3**
   * **sma5**
   * **sma10**
   * **sma21**
@@ -129,6 +130,7 @@
   * **dhigh5**
 * SMA1
   * **SMA1**
+  * **dSMA1**
 * LNSMA1
   * **lnSMA1**
 * RETURN
